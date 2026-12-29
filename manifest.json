@@ -1,0 +1,9 @@
+{
+  "name": "ト音記号 音当てフラッシュカード",
+  "short_name": "音符カード",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f7fc",
+  "theme_color": "#1674d1",
+  "description": "音符や音楽記号をランダムに練習するフラッシュカード"
+}
